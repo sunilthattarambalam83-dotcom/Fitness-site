@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Build Yourself 2.0</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px;
+      background: black;
+      border-bottom: 2px solid #222;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    header p {
+      color: gray;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #333;
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: #ccc;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: limegreen;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Build Yourself 2.0 💪</h1>
+  <p>Discipline • Training • Nutrition • No excuses</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Workout Plan 🏋️</h2>
+    <ul>
+      <li>Day 1: Chest + Triceps</li>
+      <li>Day 2: Back + Biceps</li>
+      <li>Day 3: Legs</li>
+      <li>Day 4: Shoulders + Abs</li>
+      <li>Repeat 🔁</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Nutrition 🍗</h2>
+    <ul>
+      <li>High protein meals</li>
+      <li>Eggs, rice, chicken</li>
+      <li>Drink 2–3L water</li>
+      <li>Cut junk food</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Progress Tracker 📊</h2>
+
+    <input placeholder="Current weight (kg)" />
+    <input placeholder="Goal (lean bulk / cut)" />
+
+    <button onclick="alert('Progress saved (demo) 💪')">
+      Save Progress
+    </button>
+  </div>
+
+</div>
+
+<footer>
+  “Consistency beats motivation.”
+</footer>
+
+</body>
+</html>
